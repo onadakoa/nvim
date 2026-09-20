@@ -9,10 +9,10 @@ vim.o.ignorecase = true
 vim.o.smartcase = true
 
 vim.o.autoindent = true
-vim.o.smartindent = true
 
 vim.o.smarttab = true
-vim.o.shiftwidth = 0
+vim.o.expandtab = true
+vim.o.shiftwidth = 2
 
 vim.o.scrolloff = 5
 -- vim.o.list = true
