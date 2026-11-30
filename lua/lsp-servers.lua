@@ -35,7 +35,15 @@ return {
 			Lua = {},
 		},
 	},
-	clangd = {},
+	clangd = {
+		cmd = {
+			"clangd",
+			"--background-index",
+			"--clang-tidy", -- Enables static analysis
+			"--completion-style=detailed",
+			"--header-insertion=iwyu", -- Include What You Use
+		},
+	},
 	ts_ls = {},
 	gopls = {},
 	rust_analyzer = {},
@@ -47,6 +55,11 @@ return {
 	yamlls = {},
 	docker_language_server = {},
 	dockerls = {},
-	taplo = {},
+	taplo = {
+		filetypes = { "toml" },
+	},
 	marksman = {},
+	neocmake = {},
+	mesonlsp = {},
+	fish_lsp = {},
 }

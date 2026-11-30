@@ -44,3 +44,7 @@ vim.filetype.add({
 		["docker-compose.yml"] = "yaml.docker-compose",
 	},
 })
+
+-- COMMENTS
+vim.keymap.set("n", "<C-/>", "gcc", { remap = true, desc = "Toggle comment" })
+vim.keymap.set("v", "<C-/>", "gc", { remap = true, desc = "Toggle comment" })
