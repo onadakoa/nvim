@@ -46,7 +46,7 @@ return {
 	},
 	ts_ls = {},
 	gopls = {},
-	rust_analyzer = {},
+	-- rust_analyzer = {},
 	pyright = {},
 	bashls = {},
 	html = {},
